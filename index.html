@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>عيادات مراس – فرع المحمدية | الرياض</title>
+<meta name="description" content="عيادات مراس فرع المحمدية بالرياض: إزالة الشعر بالليزر، الجلدية والعناية بالبشرة، التجميل الطبي، وطب وجراحة تجميل الأسنان. احجزي موعدك الآن عبر واتساب." />
+<meta name="theme-color" content="#06231e" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="عيادات مراس – فرع المحمدية | الرياض" />
+<meta property="og:description" content="ليزر، جلدية، تجميل طبي، وتجميل أسنان بأيدي نخبة من الأطباء في الرياض." />
+<meta property="og:image" content="https://meras-clinic-mohammadia.vercel.app/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="عيادات مراس – فرع المحمدية بالرياض" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://meras-clinic-mohammadia.vercel.app/og-image.png" />
+<style>
+:root{
+  --bg:#f6f8f7; --surface:#ffffff; --ink:#0d1f1c; --ink-2:#4b5b57; --muted:#8a9793;
+  --line:rgba(13,31,28,.08);
+  --brand:#0f5f51; --brand-2:#17826d; --brand-deep:#06231e;
+  --gold:#c9a24a; --gold-2:#e8c978;
+  --wa:#25d366;
+  --r:22px; --r-sm:14px;
+  --shadow:0 1px 2px rgba(0,0,0,.04),0 12px 40px -12px rgba(13,31,28,.18);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:'IBM Plex Sans Arabic','Cairo',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Cairo',sans-serif;line-height:1.25;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding:110px 0;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.82rem;font-weight:600;letter-spacing:.04em;color:var(--brand);background:rgba(15,95,81,.08);padding:7px 14px;border-radius:999px}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.sec-head{max-width:640px;margin-bottom:56px}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:16px 0 12px;color:var(--ink)}
+.sec-head p{color:var(--ink-2);font-size:1.05rem}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:inherit;font-weight:600;font-size:.98rem;padding:15px 26px;border-radius:999px;border:0;cursor:pointer;transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .3s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold-2),var(--gold));color:var(--brand-deep);box-shadow:0 10px 30px -10px rgba(201,162,74,.6)}
+.btn-gold:hover{box-shadow:0 16px 40px -10px rgba(201,162,74,.75)}
+.btn-glass{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(10px)}
+.btn-glass:hover{background:rgba(255,255,255,.16)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{box-shadow:0 14px 30px -12px rgba(13,31,28,.6)}
+
+/* header */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:all .4s var(--ease)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;margin-top:16px;padding:12px 14px 12px 20px;border-radius:999px;transition:all .4s var(--ease)}
+.nav.solid .nav-in{background:rgba(255,255,255,.85);backdrop-filter:blur(16px);box-shadow:var(--shadow);border:1px solid var(--line)}
+.nav:not(.solid) .nav-in{background:transparent}
+.brand{display:flex;align-items:center;gap:12px;font-family:'Cairo';font-weight:800;font-size:1.2rem;color:var(--ink);transition:color .3s}
+.nav:not(.solid) .brand,.nav:not(.solid) .links a{color:#fff}
+.brand-mark{width:40px;height:40px;border-radius:13px;background:linear-gradient(140deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:var(--gold-2);font-weight:800;box-shadow:inset 0 0 0 1px rgba(255,255,255,.15)}
+.brand small{display:block;font-family:'IBM Plex Sans Arabic';font-weight:500;font-size:.78rem;color:var(--gold);letter-spacing:0}
+.links{display:flex;gap:30px;font-size:.95rem;font-weight:500;color:var(--ink-2)}
+.links a{transition:color .2s}
+.links a:hover{color:var(--brand)}
+.nav-cta{padding:11px 20px;font-size:.9rem}
+.menu-btn{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:var(--ink)}
+.nav:not(.solid) .menu-btn{color:#fff}
+
+/* hero */
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;background:var(--brand-deep);color:#fff;padding:140px 0 90px}
+.hero-media{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;opacity:.38;transform:scale(1.08);animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.02) translate(-1%,1%)}}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(900px 500px at 85% 10%,rgba(201,162,74,.22),transparent 60%),linear-gradient(180deg,rgba(6,35,30,.55),rgba(6,35,30,.95))}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.hero .eyebrow{background:rgba(255,255,255,.08);color:var(--gold-2)}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4.3rem);font-weight:800;margin:22px 0 22px}
+.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--gold-2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.12rem;color:rgba(255,255,255,.78);max-width:560px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.trust{display:flex;gap:28px;margin-top:48px;flex-wrap:wrap}
+.trust div{border-inline-start:2px solid var(--gold);padding-inline-start:14px}
+.trust strong{display:block;font-family:'Cairo';font-size:1.7rem;font-weight:800;color:#fff;line-height:1.1}
+.trust span{font-size:.85rem;color:rgba(255,255,255,.65)}
+.hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(18px);border-radius:28px;padding:30px;box-shadow:0 30px 80px -30px rgba(0,0,0,.5)}
+.hero-card h3{font-size:1.25rem;margin-bottom:6px}
+.hero-card > p{font-size:.92rem;color:rgba(255,255,255,.7);margin-bottom:20px}
+.quick{display:grid;gap:10px}
+.quick a{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);transition:background .25s,transform .25s var(--ease)}
+.quick a:hover{background:rgba(255,255,255,.12);transform:translateX(-4px)}
+.quick .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(201,162,74,.18);color:var(--gold-2);flex-shrink:0}
+.quick .ic svg{width:20px;height:20px}
+.quick small{display:block;font-size:.78rem;color:rgba(255,255,255,.6)}
+.quick b{font-weight:600;font-size:1rem;direction:ltr;display:inline-block}
+.scroll-hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);width:26px;height:42px;border:1.5px solid rgba(255,255,255,.35);border-radius:20px;z-index:2}
+.scroll-hint::after{content:"";position:absolute;top:8px;left:50%;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--gold-2);animation:dot 1.8s var(--ease) infinite}
+@keyframes dot{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+
+/* services bento */
+.services{background:var(--bg)}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.svc{background:var(--surface);border-radius:var(--r);padding:34px;box-shadow:var(--shadow);border:1px solid var(--line);position:relative;overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s var(--ease);display:flex;flex-direction:column;gap:14px}
+.svc:hover{transform:translateY(-6px);box-shadow:0 30px 60px -20px rgba(13,31,28,.25)}
+.svc:nth-child(1){grid-column:span 4}
+.svc:nth-child(2){grid-column:span 2}
+.svc:nth-child(3){grid-column:span 2}
+.svc:nth-child(4){grid-column:span 4}
+.svc .ico{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(140deg,rgba(15,95,81,.1),rgba(23,130,109,.18));color:var(--brand)}
+.svc .ico svg{width:26px;height:26px}
+.svc h3{font-size:1.3rem;color:var(--ink)}
+.svc p{color:var(--ink-2);font-size:.97rem}
+.svc ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.svc li{font-size:.8rem;padding:5px 12px;border-radius:999px;background:var(--bg);color:var(--ink-2);border:1px solid var(--line)}
+.svc .go{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--brand);font-size:.95rem}
+.svc .go svg{width:18px;height:18px;transition:transform .3s var(--ease)}
+.svc:hover .go svg{transform:translateX(-4px)}
+.svc.feature{background:linear-gradient(150deg,var(--brand-deep),var(--brand));color:#fff;border:0}
+.svc.feature h3{color:#fff}
+.svc.feature p{color:rgba(255,255,255,.75)}
+.svc.feature .ico{background:rgba(255,255,255,.1);color:var(--gold-2)}
+.svc.feature li{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.12)}
+.svc.feature .go{color:var(--gold-2)}
+.svc .glow{position:absolute;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,74,.25),transparent 70%);top:-120px;left:-80px;pointer-events:none}
+
+/* about / stats */
+.about{background:var(--surface)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.about-img{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow)}
+.about-img img{width:100%;height:100%;object-fit:cover}
+.about-img .badge{position:absolute;bottom:20px;right:20px;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-radius:18px;padding:14px 18px;box-shadow:var(--shadow)}
+.about-img .badge b{font-family:'Cairo';font-size:1.6rem;color:var(--brand);display:block;line-height:1}
+.about-img .badge span{font-size:.8rem;color:var(--ink-2)}
+.about h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:16px 0 18px}
+.about > .about-grid > div > p{color:var(--ink-2);font-size:1.03rem;margin-bottom:28px}
+.checks{display:grid;gap:14px;margin-bottom:34px}
+.checks div{display:flex;gap:14px;align-items:flex-start}
+.checks .ok{width:28px;height:28px;border-radius:50%;background:rgba(15,95,81,.1);color:var(--brand);display:grid;place-items:center;flex-shrink:0;margin-top:2px}
+.checks .ok svg{width:14px;height:14px}
+.checks b{display:block;font-family:'Cairo';font-size:1rem}
+.checks span{font-size:.92rem;color:var(--ink-2)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:70px}
+.stat{padding:30px 24px;border-radius:var(--r);background:var(--bg);border:1px solid var(--line);text-align:center}
+.stat b{font-family:'Cairo';font-size:clamp(2rem,4vw,2.8rem);font-weight:800;color:var(--brand);display:block;line-height:1.1}
+.stat span{color:var(--ink-2);font-size:.92rem}
+
+/* process */
+.process{background:var(--bg)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{background:var(--surface);border-radius:var(--r);padding:30px 26px;border:1px solid var(--line);position:relative;transition:transform .4s var(--ease)}
+.step:hover{transform:translateY(-4px)}
+.step .n{font-family:'Cairo';font-weight:800;font-size:2.4rem;color:transparent;-webkit-text-stroke:1.2px var(--gold);line-height:1;margin-bottom:18px}
+.step h3{font-size:1.1rem;margin-bottom:8px}
+.step p{font-size:.93rem;color:var(--ink-2)}
+
+/* booking */
+.book{background:var(--brand-deep);color:#fff;overflow:hidden}
+.book::before{content:"";position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,74,.18),transparent 65%);top:-200px;right:-200px}
+.book .sec-head h2{color:#fff}
+.book .sec-head p{color:rgba(255,255,255,.7)}
+.book .eyebrow{background:rgba(255,255,255,.08);color:var(--gold-2)}
+.book-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;position:relative;z-index:1}
+.form{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:28px;padding:36px;backdrop-filter:blur(14px)}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:.88rem;margin-bottom:8px;color:rgba(255,255,255,.8)}
+.field input,.field select,.field textarea{width:100%;font-family:inherit;font-size:1rem;color:#fff;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;outline:none;transition:border .25s,background .25s}
+.field select option{color:#000}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);background:rgba(0,0,0,.3)}
+.field input::placeholder,.field textarea::placeholder{color:rgba(255,255,255,.4)}
+.field textarea{resize:vertical;min-height:90px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form .btn{width:100%;margin-top:6px}
+.form .note{font-size:.82rem;color:rgba(255,255,255,.55);text-align:center;margin-top:14px}
+.form .err{color:#ffb4a8;font-size:.85rem;min-height:1.2em;margin-top:6px}
+.contact-list{display:grid;gap:14px;margin-top:34px}
+.contact-list a,.contact-list div{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);transition:background .25s}
+.contact-list a:hover{background:rgba(255,255,255,.1)}
+.contact-list .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(201,162,74,.15);color:var(--gold-2);flex-shrink:0}
+.contact-list .ic svg{width:22px;height:22px}
+.contact-list small{display:block;font-size:.8rem;color:rgba(255,255,255,.55)}
+.contact-list b{font-weight:600;direction:ltr;display:inline-block;font-size:1.02rem}
+.addr p{font-size:.95rem;color:rgba(255,255,255,.85)}
+
+/* footer */
+footer{background:#041815;color:rgba(255,255,255,.6);padding:60px 0 30px;font-size:.92rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.08)}
+.foot .brand{color:#fff}
+.foot .brand small{color:var(--gold-2)}
+.foot nav{display:flex;flex-wrap:wrap;gap:24px}
+.foot nav a:hover{color:var(--gold-2)}
+.foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:24px;font-size:.85rem}
+.foot-bottom a:hover{color:var(--gold-2)}
+
+/* floating wa */
+.fab{position:fixed;bottom:24px;left:24px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.7);transition:transform .3s var(--ease)}
+.fab:hover{transform:scale(1.08)}
+.fab::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--wa);opacity:.5;z-index:-1;animation:pulse 2.4s infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.7);opacity:0}}
+.fab svg{width:30px;height:30px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+/* responsive */
+@media (max-width:980px){
+  .hero .wrap,.about-grid,.book-grid{grid-template-columns:1fr}
+  .hero-card{max-width:520px}
+  .bento{grid-template-columns:1fr 1fr}
+  .svc:nth-child(n){grid-column:span 1}
+  .svc:nth-child(1),.svc:nth-child(4){grid-column:span 2}
+  .steps{grid-template-columns:1fr 1fr}
+  .links{display:none}
+  .menu-btn{display:block}
+}
+@media (max-width:640px){
+  section{padding:80px 0}
+  .bento{grid-template-columns:1fr}
+  .svc:nth-child(n){grid-column:auto}
+  .steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .stat{padding:20px 10px}
+  .row2{grid-template-columns:1fr}
+  .form{padding:26px}
+  .nav-cta span.long{display:none}
+  .trust{gap:18px}
+  .hero-actions .btn{flex:1 1 100%}
+  .brand small{display:none}
+  .fab{width:54px;height:54px;bottom:18px;left:18px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" id="top">
+      <span class="brand-mark">م</span>
+      <span>مراس <small>فرع المحمدية</small></span>
+    </a>
+    <nav class="links">
+      <a href="#services">خدماتنا</a>
+      <a href="#about">عن العيادة</a>
+      <a href="#process">خطوات الحجز</a>
+      <a href="#book">احجزي الآن</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:10px">
+      <a href="https://wa.me/966555077931" target="_blank" rel="noopener" class="btn btn-gold nav-cta"><span class="long">احجزي موعدك</span><span class="short" style="display:none">احجزي</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="القائمة">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" style="padding-bottom:110px">
+  <div class="hero-media"><img src="https://images.pexels.com/photos/10521230/pexels-photo-10521230.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" /></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">عيادات مراس · فرع المحمدية بالرياض</span>
+      <h1>جمالك يليق بثقتك… <em>وإشراقة تبدأ من عناية تستحقها</em></h1>
+      <p class="lead">نقدم لك رعاية متكاملة للبشرة والجسم والأسنان، بأحدث التقنيات وأيدي نخبة من الأطباء المتخصصين، في بيئة راقية تشعرك بالراحة من أول لحظة.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/966555077931" target="_blank" rel="noopener" class="btn btn-gold">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 7 2.9 1.9 1.9 2.9 4.4 2.9 7 0 5.4-4.4 9.8-9.9 9.8z"/></svg>
+          احجزي موعدك عبر واتساب
+        </a>
+        <a href="tel:920012415" class="btn btn-glass">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          اتصلي بنا
+        </a>
+      </div>
+      <div class="trust">
+        <div><strong data-count="64">0</strong><span>طبيب متخصص</span></div>
+        <div><strong data-count="13">0</strong><span>مركزاً ومنفذاً</span></div>
+        <div><strong data-count="397">0</strong><span>ألف عميلة راضية</span></div>
+      </div>
+    </div>
+
+    <aside class="hero-card">
+      <h3>تواصلي معنا</h3>
+      <p>فريقنا جاهز للرد على استفساراتك وتحديد موعدك المناسب.</p>
+      <div class="quick">
+        <a href="https://wa.me/966555077931" target="_blank" rel="noopener">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+          <div><small>واتساب للحجز</small><b>+966 55 507 7931</b></div>
+        </a>
+        <a href="tel:920012415">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3"/></svg></span>
+          <div><small>الاتصال الموحد</small><b>920012415</b></div>
+        </a>
+        <a href="https://maps.app.goo.gl/xddKRf8abCGvCoSQ6" target="_blank" rel="noopener">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div><small>الموقع</small><b style="direction:rtl">حي المحمدية، الرياض</b></div>
+        </a>
+      </div>
+    </aside>
+  </div>
+  <div class="scroll-hint"></div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">خدماتنا</span>
+      <h2>كل ما تحتاجينه لعناية متكاملة، تحت سقف واحد</h2>
+      <p>من الليزر والعناية بالبشرة إلى التجميل الطبي وطب الأسنان، خدمات مصممة خصيصاً لتناسبك.</p>
+    </div>
+
+    <div class="bento">
+      <article class="svc feature rv">
+        <span class="glow"></span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></div>
+        <h3>إزالة الشعر بالليزر</h3>
+        <p>أحدث أجهزة الليزر وتقنية IPL لبشرة ناعمة ومشرقة، بأقل إحساس بالألم وأفضل النتائج المستمرة.</p>
+        <ul><li>وجه وجسم</li><li>تقنية IPL</li><li>جلسات مريحة</li></ul>
+        <a class="go" href="https://wa.me/966555077931" target="_blank" rel="noopener">استفسري عن الخدمة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </article>
+
+      <article class="svc rv d1">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+        <h3>الجلدية والعناية بالبشرة</h3>
+        <p>تشخيص دقيق وخطط علاجية مخصصة من أطباء الجلدية.</p>
+        <a class="go" href="https://wa.me/966555077931" target="_blank" rel="noopener">استفسري <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </article>
+
+      <article class="svc rv d2">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v14a4 4 0 0 0 8 0V3"/><path d="M8 3h8M12 3v14"/></svg></div>
+        <h3>التجميل الطبي</h3>
+        <p>نحت وتنسيق القوام وعلاجات طبية متقدمة.</p>
+        <a class="go" href="https://wa.me/966555077931" target="_blank" rel="noopener">استفسري <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </article>
+
+      <article class="svc rv d3">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5c-1.5-1.5-3.5-2-5-1.5-2.5.8-3 3.5-2.5 6.5.6 3.5 2 8.5 4.5 8.5 1.5 0 2-1.5 3-3.5.7-1.4 1.8-1.4 2.5 0 1 2 1.5 3.5 3 3.5 2.5 0 3.9-5 4.5-8.5.5-3 0-5.7-2.5-6.5-1.5-.5-3.5 0-5 1.5a2.2 2.2 0 0 1-2.5 0z"/></svg></div>
+        <h3>تجميل الأسنان وجراحة التجميل</h3>
+        <p>ابتسامة متلألئة ونتائج طبيعية بيد خبراء تجميل الأسنان والجراحة التجميلية.</p>
+        <a class="go" href="https://wa.me/966555077931" target="_blank" rel="noopener">استفسري <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </article>
+
+      <article class="svc rv" style="grid-column:span 4">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center">
+          <div style="display:flex;flex-direction:column;gap:14px">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3>استشارة أولية وتقييم شامل</h3>
+            <p>كل خطة علاج تبدأ بتقييم دقيق لاحتياجاتك، ثم نشرح لك الخيارات المناسبة بوضوح قبل أي إجراء.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:14px">
+            <h3 style="font-size:1.05rem">ماذا تتوقعين من زيارتك؟</h3>
+            <ul style="list-style:none;display:grid;gap:10px;color:var(--ink-2);font-size:.95rem">
+              <li>• تقييم مبدئي مع الطبيب المختص</li>
+              <li>• شرح الخيارات والنتائج المتوقعة</li>
+              <li>• خطة متابعة واضحة وموعد مناسب لك</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="rv">
+      <div class="about-img">
+        <img src="https://images.pexels.com/photos/6899542/pexels-photo-6899542.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="أجواء عيادات مراس فرع المحمدية" loading="lazy" />
+        <div class="badge"><b>+13</b><span>مركزاً ومنفذاً</span></div>
+      </div>
+    </div>
+    <div class="rv d1">
+      <span class="eyebrow">عن عيادات مراس</span>
+      <h2>رعاية راقية، بمعايير طبية واضحة</h2>
+      <p>في فرع المحمدية نجمع بين الخبرة الطبية والذوق الراقي، لنقدم لك تجربة مريحة وآمنة من أول استشارة حتى آخر جلسة متابعة.</p>
+      <div class="checks">
+        <div><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg></span><div><b>أطباء متخصصون</b><span>فريق طبي بخبرة متنوعة في الجلدية والتجميل وطب الأسنان.</span></div></div>
+        <div><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg></span><div><b>أحدث التقنيات</b><span>أجهزة حديثة تُستخدم وفق بروتوكولات معتمدة لسلامتك.</span></div></div>
+        <div><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg></span><div><b>خصوصية وراحة</b><span>نحرص على خصوصيتك وراحتك في كل زيارة.</span></div></div>
+      </div>
+      <a href="https://wa.me/966555077931" target="_blank" rel="noopener" class="btn btn-dark">تحدثي مع فريقنا</a>
+    </div>
+  </div>
+  <div class="wrap stats">
+    <div class="stat rv"><b data-count="64">0</b><span>طبيب متخصص</span></div>
+    <div class="stat rv d1"><b data-count="13">0</b><span>مركزاً ومنفذاً</span></div>
+    <div class="stat rv d2"><b data-count="397">0</b><span>ألف عميلة راضية</span></div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">خطوات الحجز</span>
+      <h2>أربع خطوات بسيطة لبداية أفضل</h2>
+      <p>من أول رسالة حتى موعدك، كل شيء واضح وسريع.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="n">01</div><h3>تواصلي معنا</h3><p>راسلينا عبر واتساب أو اتصلي بالرقم الموحد.</p></div>
+      <div class="step rv d1"><div class="n">02</div><h3>اختاري الخدمة</h3><p>أخبرينا بما تحتاجينه، ونرشدك للخدمة المناسبة.</p></div>
+      <div class="step rv d2"><div class="n">03</div><h3>حددي موعدك</h3><p>نرتب موعدك في الوقت الأنسب لك.</p></div>
+      <div class="step rv d3"><div class="n">04</div><h3>ابدئي رحلتك</h3><p>استقبال مريح، ثم خطة علاج ومتابعة واضحة.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING & CONTACT -->
+<section class="book" id="book">
+  <div class="wrap book-grid">
+    <div class="rv">
+      <span class="eyebrow">احجزي الآن</span>
+      <div class="sec-head" style="margin-bottom:0">
+        <h2>احجزي موعدك في دقيقة</h2>
+        <p>اكتبي بياناتك واختاري الخدمة، وسيفتح لك واتساب برسالة جاهزة لإرسالها للفريق.</p>
+      </div>
+      <div class="contact-list">
+        <a href="https://wa.me/966555077931" target="_blank" rel="noopener">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+          <div><small>واتساب للحجز والاستفسار</small><b>+966 55 507 7931</b></div>
+        </a>
+        <a href="tel:920012415">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3"/></svg></span>
+          <div><small>الاتصال الموحد</small><b>920012415</b></div>
+        </a>
+        <a href="mailto:Meras@merasmed.com">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></span>
+          <div><small>البريد الإلكتروني</small><b>Meras@merasmed.com</b></div>
+        </a>
+        <div class="addr">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div><small>العنوان · فرع المحمدية</small><p>طريق الإمام سعود بن عبدالعزيز بن محمد الفرعي، حي المحمدية، الرياض 12363</p></div>
+        </div>
+      </div>
+      <a href="https://maps.app.goo.gl/xddKRf8abCGvCoSQ6" target="_blank" rel="noopener" class="btn btn-gold" style="margin-top:24px">اتجاهات الخريطة</a>
+    </div>
+
+    <div class="rv d1">
+      <form class="form" id="bookForm" novalidate>
+        <div class="row2">
+          <div class="field"><label for="name">الاسم</label><input id="name" name="name" placeholder="اسمك الكريم" required /></div>
+          <div class="field"><label for="phone">رقم الجوال</label><input id="phone" name="phone" type="tel" dir="ltr" placeholder="05xxxxxxxx" required /></div>
+        </div>
+        <div class="field">
+          <label for="service">الخدمة</label>
+          <select id="service" name="service" required>
+            <option value="">اختاري الخدمة</option>
+            <option>إزالة الشعر بالليزر</option>
+            <option>الجلدية والعناية بالبشرة</option>
+            <option>التجميل الطبي</option>
+            <option>تجميل الأسنان وجراحة التجميل</option>
+            <option>استشارة عامة</option>
+          </select>
+        </div>
+        <div class="field"><label for="notes">ملاحظات (اختياري)</label><textarea id="notes" name="notes" placeholder="أي تفاصيل تحب نعرفها قبل الموعد"></textarea></div>
+        <div class="err" id="err"></div>
+        <button type="submit" class="btn btn-gold">أرسلي الطلب عبر واتساب</button>
+        <p class="note">لن نشارك بياناتك مع أي طرف آخر.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#top" class="brand"><span class="brand-mark">م</span><span>مراس <small>فرع المحمدية</small></span></a>
+        <p style="margin-top:14px;max-width:320px">عيادات مراس، رعاية متكاملة للبشرة والجسم والأسنان في قلب الرياض.</p>
+      </div>
+      <nav>
+        <a href="#services">خدماتنا</a>
+        <a href="#about">عن العيادة</a>
+        <a href="#process">خطوات الحجز</a>
+        <a href="#book">احجزي الآن</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>جميع الحقوق محفوظة © <span id="year"></span> عيادات مراس – فرع المحمدية بالرياض</p>
+      <p><a href="mailto:Meras@merasmed.com">Meras@merasmed.com</a></p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/966555077931" target="_blank" rel="noopener" class="fab" aria-label="واتساب">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 7 2.9 1.9 1.9 2.9 4.4 2.9 7 0 5.4-4.4 9.8-9.9 9.8z"/></svg>
+</a>
+
+<script>
+// Nav solid on scroll
+const nav = document.getElementById('nav');
+const onScroll = () => nav.classList.toggle('solid', window.scrollY > 40);
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+// Mobile menu: jump to booking
+document.getElementById('menuBtn').addEventListener('click', () => {
+  document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
+});
+
+// Reveal on scroll
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.rv').forEach((el) => io.observe(el));
+
+// Count-up numbers
+const co = new IntersectionObserver((entries) => {
+  entries.forEach((e) => {
+    if (!e.isIntersecting) return;
+    const el = e.target;
+    const target = +el.dataset.count;
+    const start = performance.now();
+    const dur = 1600;
+    const tick = (now) => {
+      const p = Math.min((now - start) / dur, 1);
+      el.textContent = Math.round((1 - Math.pow(1 - p, 3)) * target);
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+    co.unobserve(el);
+  });
+}, { threshold: 0.5 });
+document.querySelectorAll('[data-count]').forEach((el) => co.observe(el));
+
+// Booking form -> WhatsApp prefilled message
+const WA = '966555077931';
+document.getElementById('bookForm').addEventListener('submit', (ev) => {
+  ev.preventDefault();
+  const f = ev.target;
+  const name = f.name.value.trim();
+  const phone = f.phone.value.trim();
+  const service = f.service.value;
+  const err = document.getElementById('err');
+  if (!name || !phone || !service) {
+    err.textContent = 'يرجى تعبئة الاسم ورقم الجوال واختيار الخدمة.';
+    return;
+  }
+  err.textContent = '';
+  const notes = f.notes.value.trim();
+  const msg = `مرحباً، أنا ${name}.\nأرغب في حجز: ${service}.\nرقم التواصل: ${phone}` + (notes ? `\nملاحظات: ${notes}` : '');
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
